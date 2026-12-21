@@ -73,7 +73,7 @@
             >;
         };
 
-        /* LAYER 6 */
+        /* LAYER 5 */
 
         Mouse {
             bindings = <
