@@ -16,7 +16,8 @@ manifest:
       revision: main
     - name: zmk-behavior-socd
       remote: brokenax3
-      revision: main
+      # fix/hid-usage-macro: makes the A/D pair work again
+      revision: 2edcbba8314aaafec4c2167d914e048fed5fcfd6
        
   self:
     path: config
