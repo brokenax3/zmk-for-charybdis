@@ -16,8 +16,7 @@ manifest:
       revision: main
     - name: zmk-behavior-socd
       remote: brokenax3
-      # fix/hid-usage-macro: A/D fix, build-time pair check, one-report swap
-      revision: d4a86b88390a1689a1686498b4cd828cb406da75
+      revision: main
        
   self:
     path: config
